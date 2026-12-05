@@ -43,7 +43,7 @@ API docs: **http://127.0.0.1:8000/docs**. Keep the default-key demo bound to loc
 
 ## Enable real AI
 
-Stop the server. Set environment variables in the same terminal, then restart. The plain Python launcher does **not** automatically load `.env`; Docker Compose does
+Stop the server. Set environment variables in the same terminal, then restart. The plain Python launcher does **not** automatically load `.env`; Docker Compose does.
 
 PowerShell:
 
