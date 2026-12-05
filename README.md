@@ -1,6 +1,6 @@
 # FieldKit
 
-An enterprise knowledge assistant prototype for Rohit Moradiya's engineering portfolio Upload operational documents and CSV records, retrieve relevant evidence from Qdrant, and inspect answers, citations and workflow traces in a browser.
+An enterprise knowledge assistant prototype for Rohit Moradiya's engineering portfolio. Upload operational documents and CSV records, retrieve relevant evidence from Qdrant, and inspect answers, citations and workflow traces in a browser.
 
 **Status:** implemented and locally tested offline. Gemini integration is implemented with mocked workflow tests, but no live provider call has been verified. Docker and Cloud Run assets are supplied, not deployed or container-tested. This is a portfolio prototype, not a production deployment or a claim of customer work.
 
